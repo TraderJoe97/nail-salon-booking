@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #faf7f5;
+  --surface: #ffffff;
+  --ink: #231b1c;
+  --ink-muted: #6c5b5e;
+  --rose: #9e4f5e;
+  --rose-soft: #f5e6e8;
+  --border-soft: #eadfe1;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}

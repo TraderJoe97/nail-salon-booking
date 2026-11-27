@@ -1,0 +1,10 @@
+{
+  "name": "Velvet & Gloss Studio Admin",
+  "short_name": "Salon Admin",
+  "description": "Manage nail bookings, verify EFT Proof of Payment, and track studio revenue.",
+  "start_url": "/admin",
+  "display": "standalone",
+  "background_color": "#FAF7F5",
+  "theme_color": "#9E4F5E",
+  "orientation": "portrait-primary"
+}

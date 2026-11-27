@@ -1,0 +1,16 @@
+name: Expire Stale 5h Soft-Locks (Free Cron Sweep)
+
+on:
+  schedule:
+    # Runs every 30 minutes for free on GitHub Actions (lazy expiry already frees slots instantaneously)
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+jobs:
+  expire-soft-locks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call Vercel soft-lock expiry sweep endpoint
+        run: |
+          curl -fsSL -X POST "${{ secrets.APP_URL }}/api/cron/expire-locks" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}"
